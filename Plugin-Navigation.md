@@ -1,3 +1,3 @@
 Available plugins and its descriptions:
 
-*HiPlugin
+* [HiPlugin](https://github.com/Sicness/levitan/wiki/HiPlugin)
