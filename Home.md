@@ -1,5 +1,8 @@
-Welcome to the levitan wiki!
+Welcome to the Levitan - Skype bot for development teams.
 
-You can find some useful information here.
+Most important stuff
+================
 
-Address Plugin Navigation to get plugins description, input and output
+[How to configure Levitan](https://github.com/Sicness/levitan/wiki/Configuration)
+[Plugins](https://github.com/Sicness/levitan/wiki/Plugins)
+
