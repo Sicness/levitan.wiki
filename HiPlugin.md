@@ -6,6 +6,10 @@ HiPlugin - simplest plugin to check that Levitan is running. It echoes 'hello' m
 Input
 =====
 
+###Regexps
+`^\s*hello\s*$`
+
+###Example
 `hello`
 
 Output
