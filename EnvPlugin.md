@@ -11,15 +11,24 @@ Input
 ###Regexps
 
 * `^\s*\?env\s*$`
+* `^\s*\?env\s+([^ ]*)\s*$`
 * `^\s*\?env\s+take\s+([^ ]*)\s*$`
 * `^\s*\?env\s+free\s+([^ ]*)\s*$`
+* `^\s*\?env\s+help*$`
+* `^\s*\?env\s+take\s+([^ ]*)\s+([^ ]*)\s*$`
+* `^\s*\?env\s+free\s+([^ ]*)\s+([^ ]*)\s*$`
 
 ###Examples
 
-* `?env` - get the list of all the envs and statuses
-* `?env take <env name>` - take an env
-* `?env free <env name>` - set the env free
-* `?env free me` - set all envs taken by me as free.
+* For both personal chats and chat rooms:
+ * `?env <room tag>` - get the list of all the envs and statuses. If used in chat room, empty argument will be valid, command will return envs for the room it was called in
+ * `?env take <env name>` - take an env
+ * `?env free <env name>` - set the env free
+ *  `?env help` - print this help
+* For personal chats:
+ * `?env take <env name> <room tag>` - take an env, used if duplicates found.
+ * `?env free <env name> <room tag>` - free an env, used if duplicates found.
+
 
 Output
 ======
