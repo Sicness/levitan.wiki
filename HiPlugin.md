@@ -1,18 +1,18 @@
 Description
 ===========
 
-HiPlugin - simplest plugin to check that Levitan is running. It echoes 'hello' message from user. 
+HiPlugin - simplest plugin to check that Levitan is running. It echoes 'hi' message from user. 
 
 Input
 =====
 
 ###Regexps
-`^\s*hello\s*$`
+`^\s*hi\s*$`
 
 ###Example
-`hello`
+`hi`
 
 Output
 ======
 
-`hello`
+`hi`
